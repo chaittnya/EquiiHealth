@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+
+# Flask / SQLAlchemy / Alembic
+instance/
+# .migrations_history/
+# migrations/versions/__pycache__/
+*.db
+*.sqlite3
